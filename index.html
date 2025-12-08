@@ -101,7 +101,7 @@
     </section>
 
     <section id="profile" class="py-16 md:py-24 px-6 bg-black border-t border-zinc-900">
-        <div class="max-w-3xl mx-auto space-y-4">
+        <div class="max-w-3xl mx-auto space-y-4" data-aos="fade-up">
             <h2 class="text-3xl font-bold text-center text-white mb-8">Perfil Profesional</h2>
 
             <div class="bg-zinc-900 rounded-xl overflow-hidden border border-purple-500/30">
@@ -144,21 +144,21 @@
 
     <section id="certs" class="py-16 md:py-24 px-6 bg-zinc-950">
         <div class="max-w-6xl mx-auto">
-            <h2 class="text-3xl font-bold text-center text-white mb-12">Certificaciones</h2>
+            <h2 class="text-3xl font-bold text-center text-white mb-12" data-aos="fade-down">Certificaciones</h2>
             <div class="grid md:grid-cols-3 gap-6">
-                <div class="bg-zinc-900 p-8 rounded-xl border border-purple-500/20 hover:-translate-y-1 transition-transform">
+                <div class="bg-zinc-900 p-8 rounded-xl border border-purple-500/20 hover:-translate-y-1 transition-transform" data-aos="zoom-in-up" data-aos-delay="0">
                     <i data-lucide="network" class="w-10 h-10 text-purple-400 mb-4"></i>
                     <h3 class="text-xl font-bold text-white">CISCO</h3>
                     <p class="text-purple-400 text-sm mb-2">Network Associate</p>
                     <p class="text-zinc-500 text-sm">Infraestructura y seguridad.</p>
                 </div>
-                <div class="bg-zinc-900 p-8 rounded-xl border border-fuchsia-500/20 hover:-translate-y-1 transition-transform">
+                <div class="bg-zinc-900 p-8 rounded-xl border border-fuchsia-500/20 hover:-translate-y-1 transition-transform" data-aos="zoom-in-up" data-aos-delay="100">
                     <i data-lucide="terminal" class="w-10 h-10 text-fuchsia-400 mb-4"></i>
                     <h3 class="text-xl font-bold text-white">Microsoft</h3>
                     <p class="text-fuchsia-400 text-sm mb-2">Azure Solutions</p>
                     <p class="text-zinc-500 text-sm">Arquitectura en la nube.</p>
                 </div>
-                <div class="bg-zinc-900 p-8 rounded-xl border border-violet-500/20 hover:-translate-y-1 transition-transform">
+                <div class="bg-zinc-900 p-8 rounded-xl border border-violet-500/20 hover:-translate-y-1 transition-transform" data-aos="zoom-in-up" data-aos-delay="200">
                     <i data-lucide="database" class="w-10 h-10 text-violet-400 mb-4"></i>
                     <h3 class="text-xl font-bold text-white">Oracle</h3>
                     <p class="text-violet-400 text-sm mb-2">Database Pro</p>
@@ -170,12 +170,12 @@
 
     <section id="contact" class="py-16 md:py-24 px-6 bg-black text-white relative">
         <div class="max-w-4xl mx-auto text-center relative z-10">
-            <h2 class="text-3xl md:text-4xl font-bold mb-8">¿Listo para colaborar?</h2>
-            <p class="text-zinc-400 mb-12">Actualmente disponible para proyectos.</p>
+            <h2 class="text-3xl md:text-4xl font-bold mb-8" data-aos="fade-down">¿Listo para colaborar?</h2>
+            <p class="text-zinc-400 mb-12" data-aos="fade-up">Actualmente disponible para proyectos.</p>
 
-            <div class="flex flex-col md:flex-row justify-center items-center gap-4 mb-16">
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 mb-16" data-aos="zoom-in" data-aos-delay="200">
                 
-                <a href="mailto:tu-correo@ejemplo.com" class="flex items-center gap-3 px-6 py-4 bg-purple-600 text-white rounded-lg hover:bg-purple-500 transition-all w-full md:w-auto justify-center shadow-lg shadow-purple-900/40">
+                <a href="mailto:luis.enrique.matacano@gmail.com" class="flex items-center gap-3 px-6 py-4 bg-purple-600 text-white rounded-lg hover:bg-purple-500 transition-all w-full md:w-auto justify-center shadow-lg shadow-purple-900/40">
                     <i data-lucide="mail" class="w-5 h-5"></i>
                     <span>Enviar Correo</span>
                 </a>
@@ -184,14 +184,9 @@
                     <i data-lucide="message-circle" class="w-5 h-5"></i>
                     <span>WhatsApp</span>
                 </a>
-
-                <a href="tel:+525573216931" class="flex items-center gap-3 px-6 py-4 bg-zinc-900 border border-zinc-800 rounded-lg hover:border-blue-500 hover:text-blue-400 transition-all w-full md:w-auto justify-center">
-                    <i data-lucide="phone" class="w-5 h-5"></i>
-                    <span>(+52 55 7321 6931)</span>
-                </a>
             </div>
 
-            <footer class="border-t border-zinc-800 pt-8 text-zinc-500 text-sm flex justify-between">
+            <footer class="border-t border-zinc-800 pt-8 text-zinc-500 text-sm flex justify-between" data-aos="fade-up" data-aos-offset="0">
                 <p>© 2025 Luis Enrique Mata Cano.</p>
                 <p>Ing. Sistemas Computacionales</p>
             </footer>
@@ -203,12 +198,10 @@
         lucide.createIcons();
         AOS.init({ duration: 800, once: true });
 
-        // Lógica del acordeón simple
         function toggleAccordion(id) {
             const content = document.getElementById(id);
             const icon = document.getElementById('icon-' + id);
             
-            // Cerrar otros (opcional)
             document.querySelectorAll('.accordion-content').forEach(c => {
                 if(c.id !== id) {
                     c.classList.remove('open');
@@ -225,7 +218,6 @@
             }
         }
 
-        // Navbar efecto vidrio
         window.addEventListener('scroll', () => {
             const nav = document.getElementById('navbar');
             if (window.scrollY > 50) nav.classList.add('bg-black/90', 'backdrop-blur-md', 'border-b', 'border-white/10');
